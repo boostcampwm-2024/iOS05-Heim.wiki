@@ -4,3 +4,6 @@
 ## 규칙
 - 🤙 그라운드 룰
 - 🙏 [컨벤션](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+## 데일리 스크럼
+- [10/29(화)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-29%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [10/30(수)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
