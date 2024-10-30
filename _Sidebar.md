@@ -2,7 +2,7 @@
 - 📚 프로젝트 소개
 - 🙌 팀원 소개
 ## 규칙
-- 🤙 그라운드 룰
+- 🤙 [그라운드 룰](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 - 🙏 [컨벤션](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 데일리 스크럼
 - [10/29(화)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-29%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
