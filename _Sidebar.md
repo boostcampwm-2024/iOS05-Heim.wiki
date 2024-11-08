@@ -17,6 +17,9 @@
 - [10/30(수)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [10/31(목)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/04(월)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-4%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/05(화)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-5%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/06(수)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-6%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/07(목)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 회의록
 - [10/28(월)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -24,3 +27,5 @@
 - [10/30(수)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [10/31(목)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [11/04(월)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-4%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11/05(화)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-5%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11/07(목)](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/11%EC%9B%94-7%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
