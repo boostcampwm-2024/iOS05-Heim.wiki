@@ -9,13 +9,13 @@
 - 🙏 [컨벤션](https://github.com/boostcampwm-2024/iOS05-Heim/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 백로그
-- 📆 [주간 백로그](https://traveling-puma-eef.notion.site/134541202aa280eabd0ad44c91f03af3)
+- 📆 [주간 백로그](https://traveling-puma-eef.notion.site/134541202aa280eabd0ad44c91f03af3?pvs=4)
 
 ## 팀 활동
-  - 🌻[데일리 스크럼](https://www.notion.so/70744296695848b0a79e0eb708f3218d?pvs=4)
-  - 🌤️[회의록](https://www.notion.so/4efd046d2bbb423080c7c88bbca8ef97?pvs=4)
-  - 🏹[그룹회고](https://www.notion.so/2380261949f9422a97c5d8065da517c7?pvs=4)
-  - 🦶[개발일지](https://www.notion.so/788a009551fd474b91e04851b0286130?pvs=4)
+  - 🌻[데일리 스크럼](https://traveling-puma-eef.notion.site/70744296695848b0a79e0eb708f3218d?pvs=4)
+  - 🌤️[회의록](https://traveling-puma-eef.notion.site/4efd046d2bbb423080c7c88bbca8ef97?pvs=4)
+  - 🏹[그룹회고](https://traveling-puma-eef.notion.site/2380261949f9422a97c5d8065da517c7?pvs=4)
+  - 🦶[개발일지](https://traveling-puma-eef.notion.site/788a009551fd474b91e04851b0286130?pvs=4)
 
 ## 학습정리
   - 😈 [단방향/양방향 데이터 Flow](https://www.notion.so/Flow-135541202aa280bb9bf5e6863e6992a8?pvs=4)
