@@ -30,3 +30,5 @@
   - 👑 [DIContainer](https://www.notion.so/DIContainer-a3bbcfb102984f0b971464a02e7776ec?pvs=4)
   - 👑 [SnapKit](https://www.notion.so/SnapKit-f159b60348654628a417ffcb8089b135?pvs=4)
   - 👑 [FileManager](https://www.notion.so/FileManager-a54c71c6aec846ef980dbf87cdcf6794?pvs=4)
+  - 👑 [앱 배포] (https://www.notion.so/5e2d4b0541c24304beb4f600803291a2?pvs=4)
+  - 👑 [Coordinator 적용하기] (https://www.notion.so/Coordinator-0001f01bbf0941cc911ed164fcef2aec?pvs=4)
