@@ -17,7 +17,7 @@
 - Swift: **5.9**
 - 배포타겟: **iOS 15+**
 - 의존성 관리: **SPM**
-- 작업 일정관리: **Github WiKi / Projects**
+- 작업 일정관리: **Github WiKi / Projects / Notion**
 
 <br>
 
@@ -30,9 +30,10 @@
 
 ### 🔑 핵심 기술 스택
 
-- UI: **UIKit** + **SwiftUI**
+- UI: **UIKit**
 - AI: **CoreML**
-- Persistent: **CloudKit**
+- Generative AI: **Gemini**
+- Persistent: **FileManager**
 - Media: **AVFoundation**, **Speech**
 - Test: **XCTest**
 - Reactive Programming: **Combine**
@@ -44,7 +45,6 @@
 
 - Layout: **SnapKit**
 - Lint: **SwiftLint**
+- Animation: **Lottie**
 
 <br>
-
-
